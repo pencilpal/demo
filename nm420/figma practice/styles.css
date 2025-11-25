@@ -1,0 +1,62 @@
+*{ 
+    box-sizing: border-box;
+
+}
+
+body{
+    margin: 0px;
+    background-color: #ccc;
+
+
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+
+}
+
+#container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+#header{
+width: 100%;
+background-color: lightgoldenrodyellow;
+height: 50px;
+display: flex;
+align-items: center;
+gap: 30px;
+padding: 0px 15px;
+}
+#header a {
+    text-decoration: none;
+    color: black;
+}
+.logo{ 
+    width: 25px;
+    height: 25px;
+    background-image: url(##);
+}
+
+#hero{
+width: 100%;
+background-color: lightpink;
+}
+
+#map{
+width: 100%;
+background-color: lightseagreen;
+}
+
+#examples{
+width: 100%;
+background-color: lightsalmon;
+}
+
+#footer{
+width: 100%;
+background-color: lightskyblue;
+}

@@ -1,0 +1,67 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: green;
+    margin: 0px;
+}
+
+.column {
+    background-color: #ccc;
+    border: 1px solid black;
+    padding: 20px;
+    flex: 25%;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* For Ipads: on screens 992px or less, go from 4 columns to 2 */
+@media screen and (max-width: 992px)
+{
+    .column{
+        flex: 50%;
+    }
+    h2{
+        color: purple;
+    }
+}
+
+/* for phones: on screens 600px wide or less make the columns stack*/
+@media screen and (max-width: 600px)
+{
+.container{
+    flex-direction: column;
+
+}
+ ul {
+        flex-direction: column;
+    }
+h2{
+    color: pink;
+}
+}
+
+/* add for nav menu */
+ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    background-color: #333;
+    display: flex;
+}
+
+ul li a {
+    display: block;
+    color: #fff;
+    padding: 14px 16px;
+    text-decoration: none;
+
+}
+
+ul li a:hover {
+    background-color: #111;
+}
